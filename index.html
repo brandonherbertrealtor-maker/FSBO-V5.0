@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>FSBO Seller Readiness | For Sale By Owner Guide | Weichert Realtors SPM</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Selling Without an Agent? Take This Readiness Check">
+    <meta property="og:description" content="15 questions to assess your readiness to sell on your own (FSBO) and see where you might need support.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brandonherbertrealtor-maker.github.io/fsbo-readiness/">
+
+    <style>
+        /* ---------- MOODY, STREAMLINED RESET ---------- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(145deg, #0b0b1a 0%, #1a1b3a 100%);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif;
+            min-height: 100vh;
+            padding: 20px 12px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            color: #e0e0ff;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* ---------- MOODY HEADER ---------- */
+        .hero {
+            margin-bottom: 24px;
+            padding: 0 4px;
+        }
+
+        .hero h1 {
+            font-size: 34px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            background: linear-gradient(to right, #c7d2fe, #a5b4fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 16px;
+            color: #a0a8d0;
+            max-width: 500px;
+        }
+
+        .fsbo-definition {
+            background: rgba(99, 102, 241, 0.15);
+            border-left: 4px solid #6366f1;
+            padding: 16px 18px;
+            border-radius: 16px;
+            margin: 16px 0 20px;
+            color: #e0e7ff;
+            font-size: 15px;
+            line-height: 1.5;
+            backdrop-filter: blur(4px);
+        }
+        
+        .fsbo-definition strong {
+            color: #a5b4fc;
+            font-weight: 700;
+        }
+
+        .badge-row {
+            display: flex;
+            gap: 10px;
+            margin: 16px 0 20px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.06);
+            backdrop-filter: blur(6px);
+            padding: 6px 14px;
+            border-radius: 40px;
+            color: #cbd5e1;
+            font-size: 13px;
+            font-weight: 500;
+            border: 1px solid rgba(165, 180, 252, 0.3);
+        }
+
+        /* ---------- CARD ---------- */
+        .card {
+            background: #12122b;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 30px 50px -20px rgba(0,0,0,0.8);
+            padding: 24px 18px;
+            border: 1px solid #2d2f5a;
+        }
+
+        /* ---------- PROGRESS ---------- */
+        .progress-container {
+            background: #1c1d3e;
+            border-radius: 40px;
+            padding: 18px 16px;
+            margin-bottom: 28px;
+            border: 1px solid #34376b;
+        }
+
+        .progress-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #b9c2f0;
+            margin-bottom: 10px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+
+        .progress-bar {
+            height: 12px;
+            background: #26284f;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #6366f1, #8b5cf6);
+            width: 0%;
+            transition: width 0.3s ease;
+            border-radius: 20px;
+        }
+
+        .progress-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #9ca3d0;
+            font-size: 13px;
+            font-weight: 500;
+            margin-top: 6px;
+            text-transform: uppercase;
+        }
+
+        /* ---------- QUESTIONS (DARK THEME) ---------- */
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #e0e7ff;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-title .badge {
+            background: #4f52b5;
+            color: white;
+            border: none;
+            font-size: 12px;
+            padding: 4px 10px;
+        }
+
+        .question-block {
+            background: #171835;
+            border-radius: 24px;
+            padding: 20px 18px;
+            margin-bottom: 20px;
+            border: 1px solid #2f3366;
+            display: block;
+        }
+
+        .question-text {
+            font-weight: 600;
+            color: #e2e5ff;
+            margin-bottom: 16px;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .options-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .option-btn {
+            background: #1f2145;
+            border: 1.5px solid #3c3f7a;
+            border-radius: 40px;
+            padding: 16px 18px;
+            font-size: 15px;
+            font-weight: 500;
+            color: #cbd5e1;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-align: left;
+            width: 100%;
+            min-height: 56px;
+            display: flex;
+            align-items: center;
+            line-height: 1.4;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .option-btn:active {
+            background: #2b2f60;
+            transform: scale(0.99);
+        }
+
+        .option-btn.selected {
+            background: #4f52b5;
+            border-color: #818cf8;
+            color: white;
+            font-weight: 500;
+            box-shadow: 0 8px 16px -4px #4f52b5;
+        }
+
+        /* ---------- RESULTS GATE (OPTIONAL EMAIL) ---------- */
+        .gate-box {
+            background: #1c1e42;
+            border-radius: 28px;
+            padding: 24px 20px;
+            margin-top: 30px;
+            border: 2px dashed #6366f1;
+            display: none;
+        }
+
+        .gate-box h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #e0e7ff;
+            margin-bottom: 6px;
+        }
+
+        .gate-box p {
+            color: #a5b4fc;
+            margin-bottom: 18px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 16px 18px;
+            border: 1.5px solid #3d4080;
+            border-radius: 48px;
+            font-size: 15px;
+            background: #13142f;
+            color: white;
+            -webkit-appearance: none;
+        }
+
+        .form-group input::placeholder {
+            color: #6b72b0;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #818cf8;
+            box-shadow: 0 0 0 3px rgba(99,102,241,0.3);
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 18px 0;
+            padding: 8px 14px;
+            background: #20224a;
+            border-radius: 48px;
+            border: 1px solid #4c51a5;
+        }
+
+        .checkbox-group input {
+            width: 22px;
+            height: 22px;
+            accent-color: #6366f1;
+        }
+
+        .checkbox-group label {
+            font-size: 14px;
+            color: #cbd5e1;
+            flex: 1;
+        }
+
+        .cta-button {
+            background: #6366f1;
+            color: white;
+            border: none;
+            padding: 18px 20px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 18px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s;
+            box-shadow: 0 10px 20px -5px #4f52b5;
+            min-height: 60px;
+            letter-spacing: 0.3px;
+        }
+
+        .cta-button:active {
+            background: #4f52b5;
+            transform: scale(0.98);
+        }
+
+        .cta-button:disabled {
+            background: #4b4f9f;
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+
+        /* ---------- MODAL (RESULTS) ---------- */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(5,5,20,0.95);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 16px;
+            overflow-y: auto;
+        }
+
+        .modal-content {
+            background: #141536;
+            border-radius: 36px;
+            max-width: 600px;
+            width: 100%;
+            margin: 30px auto;
+            padding: 30px 20px;
+            border: 1px solid #40448c;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+        }
+
+        .modal-header {
+            margin-bottom: 24px;
+        }
+
+        .modal-header h2 {
+            font-size: 28px;
+            color: #e0e7ff;
+            font-weight: 700;
+        }
+
+        .final-score-box {
+            background: linear-gradient(145deg, #1f2150, #12133a);
+            border-radius: 28px;
+            padding: 24px 20px;
+            color: white;
+            margin-bottom: 28px;
+            border: 1px solid #5659b5;
+        }
+
+        .final-score-number {
+            font-size: 64px;
+            font-weight: 800;
+            line-height: 1;
+            margin: 8px 0 4px;
+            color: #c7d2fe;
+        }
+
+        .grade-badge {
+            font-size: 22px;
+            font-weight: 600;
+            color: #a5b4fc;
+            margin: 4px 0;
+            text-transform: capitalize;
+        }
+
+        .lead-score-badge {
+            display: inline-block;
+            padding: 8px 18px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 12px;
+        }
+        .high-risk { background: #b91c1c; color: white; }
+        .moderate-risk { background: #b45309; color: white; }
+        .low-risk { background: #065f46; color: white; }
+
+        .category-results {
+            display: grid;
+            gap: 18px;
+            margin: 30px 0;
+        }
+
+        .category-card {
+            background: #1b1d40;
+            border-radius: 22px;
+            padding: 20px 16px;
+            border-left: 5px solid;
+            box-shadow: 0 8px 12px -6px black;
+        }
+
+        .category-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .category-name {
+            font-weight: 700;
+            font-size: 17px;
+            color: #e0e7ff;
+        }
+
+        .category-score {
+            font-weight: 700;
+            font-size: 22px;
+        }
+
+        .why-matters {
+            background: #262959;
+            border-radius: 16px;
+            padding: 14px;
+            margin: 14px 0;
+            color: #b9c2f0;
+            font-size: 13px;
+            line-height: 1.5;
+            border-left: 3px solid #818cf8;
+        }
+
+        .action-plan h4 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #cbd5e1;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .action-list {
+            list-style: none;
+        }
+
+        .action-list li {
+            padding: 8px 0 8px 22px;
+            position: relative;
+            font-size: 13px;
+            color: #a5b4fc;
+            border-bottom: 1px solid #2f3366;
+            line-height: 1.5;
+        }
+        .action-list li:last-child { border-bottom: none; }
+        .action-list li:before {
+            content: "→";
+            color: #818cf8;
+            font-weight: 600;
+            position: absolute;
+            left: 4px;
+        }
+
+        .priority-plan {
+            background: #0e0f28;
+            border-radius: 24px;
+            padding: 24px 20px;
+            margin: 30px 0;
+            border: 1px solid #4b4fa3;
+        }
+        .priority-plan h3 { color: #e0e7ff; font-size: 20px; margin-bottom: 16px; }
+        .priority-step {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #1c1e44;
+            border-radius: 18px;
+            padding: 14px;
+            margin-bottom: 10px;
+        }
+        .step-num {
+            background: #6366f1;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            flex-shrink: 0;
+            color: white;
+        }
+
+        .nar-data {
+            background: #1b1c42;
+            border-radius: 24px;
+            padding: 24px 20px;
+            margin: 28px 0;
+            border: 1px solid #5f67c0;
+        }
+        .nar-data h3 {
+            font-size: 20px;
+            color: #e0e7ff;
+            margin-bottom: 18px;
+            font-weight: 700;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+        .stat-card {
+            background: #262956;
+            border-radius: 20px;
+            padding: 18px 10px;
+            text-align: center;
+            border: 1px solid #555bb5;
+        }
+        .stat-number {
+            font-size: 28px;
+            font-weight: 800;
+            color: #a5b4fc;
+            line-height: 1.2;
+        }
+        .stat-label {
+            font-size: 12px;
+            color: #b1bbf0;
+            margin-top: 6px;
+        }
+
+        .share-section {
+            display: flex;
+            gap: 10px;
+            margin: 24px 0;
+        }
+        .share-btn {
+            flex: 1;
+            padding: 14px 10px;
+            border-radius: 40px;
+            border: none;
+            font-weight: 600;
+            font-size: 14px;
+            background: #2f3366;
+            color: #e0e7ff;
+            min-width: 100px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .share-btn:hover {
+            background: #3c407c;
+        }
+
+        .faq-section {
+            margin: 30px 0;
+        }
+        .faq-section h3 {
+            margin-bottom: 16px;
+            color: #e0e7ff;
+        }
+        .faq-item {
+            background: #1a1c40;
+            border-radius: 20px;
+            padding: 18px 16px;
+            margin-bottom: 12px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .faq-item:hover {
+            background: #20234a;
+        }
+        .faq-question {
+            font-weight: 600;
+            color: #e0e7ff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 15px;
+        }
+        .faq-answer {
+            margin-top: 14px;
+            font-size: 14px;
+            color: #b9c2f0;
+            line-height: 1.5;
+            display: none;
+            border-top: 1px solid #3c407c;
+            padding-top: 14px;
+        }
+        .faq-item.active .faq-answer { display: block; }
+
+        .consult-btn {
+            background: #6366f1;
+            color: white;
+            border: none;
+            padding: 18px 20px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 18px;
+            width: 100%;
+            margin: 16px 0;
+            box-shadow: 0 8px 16px #4f52b5;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .consult-btn:hover {
+            background: #4f52b5;
+        }
+
+        .agent-contact {
+            background: #1b1d42;
+            border-radius: 24px;
+            padding: 22px;
+            text-align: center;
+            margin: 24px 0;
+        }
+        .agent-contact .name { font-size: 20px; font-weight: 700; color: #e0e7ff; }
+        .brokerage { color: #a5b4fc; font-weight: 600; margin: 6px 0; }
+
+        .download-btn {
+            background: #0f766e;
+            color: white;
+            border: none;
+            padding: 16px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            width: 100%;
+            margin: 16px 0;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .download-btn:hover {
+            background: #0b5e57;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>FSBO Seller Readiness</h1>
+            <p>15 questions to assess your readiness to sell on your own – and where you might need support.</p>
+        </div>
+
+        <!-- Clear FSBO Definition -->
+        <div class="fsbo-definition">
+            <strong>What is FSBO?</strong> (pronounced "fizz-bo") stands for <strong>"For Sale By Owner"</strong> – selling your home without a real estate agent. This tool helps you understand if you're ready for the challenge.
+        </div>
+
+        <div class="badge-row">
+            <span class="badge">⚡ 5-Minute Read</span>
+            <span class="badge">📊 NAR Data Inside</span>
+            <span class="badge">🧠 FSBO-Specific</span>
+        </div>
+
+        <div class="card">
+            <!-- Progress -->
+            <div class="progress-container">
+                <div class="progress-title">Your Progress</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-stats">
+                    <span id="progressCount">0 of 15 Answered</span>
+                    <span id="completionStatus">Incomplete</span>
+                </div>
+            </div>
+
+            <!-- Questions -->
+            <div class="section-title">
+                <span class="badge">15 Questions</span> Be Honest With Yourself
+            </div>
+            <div id="questionsContainer"></div>
+
+            <!-- Optional email gate (hidden until complete) -->
+            <div class="gate-box" id="resultsGate">
+                <h3>You're Done!</h3>
+                <p>Your FSBO readiness report is ready. Enter your email to save it, or just tap below.</p>
+                <form id="leadForm">
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email (Optional)">
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" name="sms_consent" id="smsConsent">
+                        <label for="smsConsent">📱 Get FSBO Tips (Optional)</label>
+                    </div>
+                    <button type="submit" class="cta-button" id="unlockButton">
+                        See My Results
+                    </button>
+                </form>
+                <p style="font-size:11px; color:#6b72b0; margin-top:12px;">No spam, just helpful FSBO guidance.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL (results) -->
+    <div class="modal-overlay" id="resultsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Your FSBO Readiness Score</h2>
+            </div>
+
+            <div id="fullResults"></div>
+
+            <!-- NAR data section -->
+            <div class="nar-data">
+                <h3>FSBO Reality Check</h3>
+                <div class="stats-grid">
+                    <div class="stat-card"><span class="stat-number">10%</span><div class="stat-label">of sales are FSBO (NAR 2024)</div></div>
+                    <div class="stat-card"><span class="stat-number">$310k</span><div class="stat-label">median FSBO sale price</div></div>
+                    <div class="stat-card"><span class="stat-number">$405k</span><div class="stat-label">agent-assisted median</div></div>
+                    <div class="stat-card"><span class="stat-number">3x</span><div class="stat-label">more liability without an agent</div></div>
+                </div>
+            </div>
+
+            <div class="share-section">
+                <button class="share-btn" onclick="shareFB()">📘 Share</button>
+                <button class="share-btn" onclick="shareText()">💬 Text</button>
+                <button class="share-btn" onclick="shareEmail()">✉️ Email</button>
+            </div>
+
+            <div class="faq-section">
+                <h3>FSBO Questions?</h3>
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">Can I really save commission by going FSBO? <span>+</span></div>
+                    <div class="faq-answer">Maybe – but NAR data shows FSBOs typically sell for $95k less than agent-assisted homes. Net proceeds are often lower even after commission.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">What's the hardest part of FSBO? <span>+</span></div>
+                    <div class="faq-answer">Pricing, marketing, paperwork, negotiation, and liability – all while managing showings and your daily life.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">Can I switch to an agent later? <span>+</span></div>
+                    <div class="faq-answer">Yes. If your home sits on the market, you can always list with an agent. Many FSBOs eventually do.</div>
+                </div>
+            </div>
+
+            <button class="consult-btn" onclick="scheduleConsult()">
+                Talk to Brandon – Free FSBO Review
+            </button>
+
+            <div class="agent-contact">
+                <div class="name">Brandon Herbert</div>
+                <div class="brokerage">Weichert Realtors SPM</div>
+                <div>901-286-3213</div>
+                <div>brandonherbertrealtor@gmail.com</div>
+            </div>
+
+            <button class="download-btn" onclick="downloadPDF()">📥 Save Report</button>
+            <button class="cta-button" onclick="closeModal()" style="background:#4b4f9f;">Close</button>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            // ------------------------------------------------------------
+            // 15 QUESTIONS – FSBO-SPECIFIC
+            // 1 = low readiness / high risk, 5 = high readiness / low risk
+            // ------------------------------------------------------------
+            const questions = [
+                { 
+                    text: "How confident are you in pricing your home accurately without agent guidance?", 
+                    category: "Pricing Strategy", 
+                    options: ["Not confident – I'd guess", "Somewhat – I'd use Zillow", "Very – I can analyze comps"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Do you have professional photos and marketing materials ready?", 
+                    category: "Marketing Exposure", 
+                    options: ["No – just phone photos", "Decent photos, no pro", "Yes – professional photos"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "How familiar are you with your state's disclosure requirements?", 
+                    category: "Legal / Disclosures", 
+                    options: ["Never heard of them", "Know they exist", "Yes, I have forms ready"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Have you created a complete seller's disclosure?", 
+                    category: "Legal / Disclosures", 
+                    options: ["No", "Started but not done", "Yes, completed"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Where do you plan to list your home?", 
+                    category: "Marketing Exposure", 
+                    options: ["Yard sign only", "Zillow FSBO only", "Multiple platforms + MLS"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "How comfortable are you negotiating directly with buyers and their agents?", 
+                    category: "Negotiation", 
+                    options: ["Not comfortable", "Somewhat", "Very comfortable"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Do you understand contingencies (inspection, financing, appraisal)?", 
+                    category: "Contract Knowledge", 
+                    options: ["No", "Heard of them", "Yes, I understand them"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Have you read a standard purchase agreement before?", 
+                    category: "Contract Knowledge", 
+                    options: ["No", "Skimmed one", "Yes, thoroughly"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Do you have a real estate attorney lined up?", 
+                    category: "Legal / Disclosures", 
+                    options: ["No", "Have a name", "Yes, on retainer"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "How will you handle showings and open houses?", 
+                    category: "Seller Flexibility", 
+                    options: ["Very limited availability", "Some availability", "Extremely flexible"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Have you had a pre-listing inspection?", 
+                    category: "Home Condition", 
+                    options: ["No", "Considering it", "Yes, completed"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Do you have all renovation permits and receipts?", 
+                    category: "Home Condition", 
+                    options: ["No permits", "Some permits", "All permits ready"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "How will you handle buyer financing issues or low appraisals?", 
+                    category: "Risk Awareness", 
+                    options: ["No idea", "Some idea", "Have a plan"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "Do you know what happens if the inspection reveals problems?", 
+                    category: "Risk Awareness", 
+                    options: ["No", "Vaguely", "Yes, I know the process"], 
+                    scores: [1, 3, 5] 
+                },
+                { 
+                    text: "How confident are you managing the entire process while working/living your life?", 
+                    category: "Mindset", 
+                    options: ["Not confident", "Somewhat", "Very confident"], 
+                    scores: [1, 3, 5] 
+                }
+            ];
+
+            // Categories with FSBO-focused weights
+            const categories = [
+                { name: "Pricing Strategy", rating: 2.5, weight: 0.12 },
+                { name: "Marketing Exposure", rating: 2.5, weight: 0.12 },
+                { name: "Legal / Disclosures", rating: 2.5, weight: 0.14 },
+                { name: "Contract Knowledge", rating: 2.5, weight: 0.12 },
+                { name: "Negotiation", rating: 2.5, weight: 0.10 },
+                { name: "Home Condition", rating: 2.5, weight: 0.10 },
+                { name: "Risk Awareness", rating: 2.5, weight: 0.12 },
+                { name: "Seller Flexibility", rating: 2.5, weight: 0.08 },
+                { name: "Mindset", rating: 2.5, weight: 0.10 }
+            ];
+
+            const answers = new Array(questions.length).fill(null);
+            const scriptURL = 'https://script.google.com/macros/s/AKfycbwCIRmmOqXVGKBVTKx9YTjS403ZTY_sfcgiAa4CW6siJ5mmOZSl9z5meWhDs5EF99B0/exec';
+
+            // Get DOM elements
+            const questionsContainer = document.getElementById('questionsContainer');
+            const progressFill = document.getElementById('progressFill');
+            const progressCount = document.getElementById('progressCount');
+            const completionStatus = document.getElementById('completionStatus');
+            const resultsGate = document.getElementById('resultsGate');
+            const unlockButton = document.getElementById('unlockButton');
+            const leadForm = document.getElementById('leadForm');
+
+            // Render questions
+            function renderQuestions() {
+                if (!questionsContainer) {
+                    console.error('Questions container not found');
+                    return;
+                }
+                
+                questionsContainer.innerHTML = '';
+                
+                questions.forEach((q, i) => {
+                    const block = document.createElement('div');
+                    block.className = 'question-block';
+                    block.id = `q-${i}`;
+                    
+                    const questionText = document.createElement('div');
+                    questionText.className = 'question-text';
+                    questionText.textContent = `${i+1}. ${q.text}`;
+                    
+                    const optionsGrid = document.createElement('div');
+                    optionsGrid.className = 'options-grid';
+                    
+                    q.options.forEach((opt, j) => {
+                        const btn = document.createElement('div');
+                        btn.className = 'option-btn';
+                        if (answers[i] === j) btn.classList.add('selected');
+                        btn.textContent = opt;
+                        btn.onclick = () => selectAnswer(i, j);
+                        optionsGrid.appendChild(btn);
+                    });
+                    
+                    block.appendChild(questionText);
+                    block.appendChild(optionsGrid);
+                    questionsContainer.appendChild(block);
+                });
+            }
+
+            // Select answer
+            window.selectAnswer = function(qIdx, optIdx) {
+                answers[qIdx] = optIdx;
+                
+                // Update UI
+                const questionBlock = document.getElementById(`q-${qIdx}`);
+                if (questionBlock) {
+                    const buttons = questionBlock.querySelectorAll('.option-btn');
+                    buttons.forEach((btn, idx) => {
+                        if (idx === optIdx) {
+                            btn.classList.add('selected');
+                        } else {
+                            btn.classList.remove('selected');
+                        }
+                    });
+                }
+                
+                updateScores();
+                updateProgress();
+            };
+
+            // Update category scores
+            function updateScores() {
+                // Count questions per category
+                const counts = {};
+                categories.forEach(c => counts[c.name] = 0);
+                questions.forEach(q => counts[q.category] = (counts[q.category] || 0) + 1);
+
+                // Reset to baseline
+                categories.forEach(c => c.rating = 2.5);
+
+                // Apply answers
+                questions.forEach((q, idx) => {
+                    const ans = answers[idx];
+                    if (ans !== null) {
+                        const score = q.scores[ans];
+                        const cat = categories.find(c => c.name === q.category);
+                        if (cat) {
+                            const cnt = counts[q.category] || 1;
+                            cat.rating = ((cat.rating * cnt) - 2.5 + score) / cnt;
+                        }
+                    }
+                });
+                
+                // Round ratings
+                categories.forEach(c => {
+                    c.rating = Math.min(5, Math.max(1, Math.round(c.rating * 10) / 10));
+                });
+            }
+
+            // Update progress bar
+            function updateProgress() {
+                const answered = answers.filter(a => a !== null).length;
+                const percentage = (answered / questions.length) * 100;
+                
+                if (progressFill) progressFill.style.width = percentage + '%';
+                if (progressCount) progressCount.innerText = `${answered} of ${questions.length} Answered`;
+                
+                if (answered === questions.length) {
+                    if (completionStatus) {
+                        completionStatus.innerHTML = 'Complete';
+                        completionStatus.style.color = '#4ade80';
+                    }
+                    if (resultsGate) resultsGate.style.display = 'block';
+                } else {
+                    if (completionStatus) {
+                        completionStatus.innerHTML = 'Incomplete';
+                        completionStatus.style.color = '#9ca3d0';
+                    }
+                    if (resultsGate) resultsGate.style.display = 'none';
+                }
+            }
+
+            // Form submit
+            if (leadForm) {
+                leadForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    if (unlockButton) {
+                        unlockButton.disabled = true;
+                        unlockButton.innerText = 'Loading...';
+                    }
+
+                    const formData = new FormData(this);
+                    if (formData.get('email')) {
+                        fetch(scriptURL, { method: 'POST', body: formData, mode: 'no-cors' }).catch(() => {});
+                    }
+
+                    // Calculate total score
+                    let total = 0;
+                    categories.forEach(c => total += c.rating * c.weight);
+                    total = Math.round(total * 10) / 10;
+                    
+                    showResults(total);
+
+                    if (unlockButton) {
+                        unlockButton.disabled = false;
+                        unlockButton.innerText = 'See My Results';
+                    }
+                    this.reset();
+                });
+            }
+
+            // Get category data
+            function getCategoryData(cat, score) {
+                const db = {
+                    "Pricing Strategy": {
+                        why: "FSBOs typically sell for $95,000 less than agent-assisted homes – pricing is the #1 reason.",
+                        low: [
+                            "📊 Pull 10-15 SOLD comparables within 0.5 miles, same bedroom count, sold in last 3-6 months.",
+                            "🚫 Never use active listings as comps – only sold prices matter.",
+                            "📉 Avoid Zestimates – they have a 7.5% error rate and don't reflect condition.",
+                            "💡 Consider a professional appraisal ($450-600) – best $ you'll spend.",
+                            "📋 Create a spreadsheet: address, sold price, $/sqft, days on market, condition notes."
+                        ],
+                        moderate: [
+                            "📈 Calculate price per square foot for each comp – look for outliers.",
+                            "🏘️ Adjust for upgrades: updated kitchen adds value, pool may not.",
+                            "📅 Monitor how long similar homes sit before price drops.",
+                            "💎 Price just below psychological thresholds ($399,900 vs $405,000)."
+                        ],
+                        high: [
+                            "🎯 Consider a slightly aggressive price to drive multiple offers.",
+                            "📊 Prepare a pricing justification document for buyers.",
+                            "💡 Get a second opinion from a flat-fee CMA service."
+                        ]
+                    },
+                    "Marketing Exposure": {
+                        why: "FSBOs reach 20% of buyers – MLS-listed homes get 3.5x more showings.",
+                        low: [
+                            "📱 List on EVERY free platform: Facebook Marketplace, Craigslist, Zillow FSBO, Realtor.com FSBO, Nextdoor, local FB groups.",
+                            "📸 Invest in pro photos ($150-400) – listings with pro photos get 61% more views.",
+                            "🪧 Yard sign with QR code to your listing – 62% of buyers drive by first.",
+                            "🎥 Shoot vertical video for Instagram Reels and TikTok – show the flow of your home.",
+                            "📝 Write a description focused on benefits, not features: 'Chef's kitchen' vs 'stainless appliances.'"
+                        ],
+                        moderate: [
+                            "📅 Repost every 4-5 days – algorithms bury posts after 72 hours.",
+                            "🚀 Boost your best FB post for $20-30 targeting your zip +5 miles.",
+                            "🏡 Create a simple property website with photos, video, and contact form.",
+                            "📧 Build an email list of interested neighbors – they have friends who might buy."
+                        ],
+                        high: [
+                            "💎 Consider a flat-fee MLS service ($100-400) – syndicates to 100+ sites.",
+                            "🎥 Add a 3D virtual tour or Matterport – gets 87% more views.",
+                            "📊 Run retargeting ads to people who visited your listing."
+                        ]
+                    },
+                    "Legal / Disclosures": {
+                        why: "Incomplete disclosures cause 80% of FSBO lawsuits – one mistake can cost your entire equity.",
+                        low: [
+                            "📋 Download your state's mandatory disclosure form – complete it NOW, not at offer.",
+                            "🏘️ Gather HOA documents, bylaws, fee schedules, and meeting minutes.",
+                            "📁 Find permits for any major work: roof, electrical, plumbing, additions.",
+                            "⚠️ If home built before 1978, get lead-based paint disclosure ready.",
+                            "⚖️ Find a real estate attorney NOW – not when you have an offer."
+                        ],
+                        moderate: [
+                            "📝 Write 'unknown' where unsure – never leave blanks, never lie.",
+                            "📋 Create a disclosure packet organized by category.",
+                            "💡 Have attorney review your disclosure before listing."
+                        ],
+                        high: [
+                            "📂 Digitize everything – create a folder ready to share.",
+                            "📋 Include receipts for major repairs – shows pride of ownership.",
+                            "⚖️ Consider seller's title insurance to protect yourself."
+                        ]
+                    },
+                    "Contract Knowledge": {
+                        why: "One missed deadline can kill the deal or cost you thousands.",
+                        low: [
+                            "📜 Download and read your state's standard purchase agreement – it's online.",
+                            "⚠️ Learn the 3 key contingencies: inspection, financing, appraisal – these are buyer exit ramps.",
+                            "📅 Understand key dates: option period, closing date, possession – missing deadlines voids contract.",
+                            "❓ Write down 10 questions and ask a real estate attorney ($300-500 review).",
+                            "📋 Learn about earnest money – how much, who holds it, when it's at risk."
+                        ],
+                        moderate: [
+                            "🔍 Study common addenda: inspection objection, financing, lead-based paint.",
+                            "📝 Practice filling out a blank contract with a friend – spot confusing sections.",
+                            "⚠️ Understand attorney review periods (required in some states)."
+                        ],
+                        high: [
+                            "📂 Create a contract checklist to track deadlines.",
+                            "💡 Learn about 'time is of the essence' clauses – they're serious.",
+                            "⚖️ Have your attorney pre-review your strategy for common scenarios."
+                        ]
+                    },
+                    "Negotiation": {
+                        why: "Poor negotiation costs FSBOs 4-6% – on a $400k home, that's $16-24k.",
+                        low: [
+                            "🤝 Practice 'I'll need to think about that' – never accept on the spot.",
+                            "📝 Write your top 3 priorities and 3 non-negotiables BEFORE any offer.",
+                            "💬 Role-play with a friend: 'This is our final offer,' 'Take it or leave it.'",
+                            "📊 Know the math: $5,000 credit = ~$30/month on mortgage – keep perspective.",
+                            "🎯 Learn your bottom line NET number, not just sale price."
+                        ],
+                        moderate: [
+                            "🎯 Prepare your BATNA (Best Alternative) – what's your walk-away?",
+                            "📉 Learn to trade: price reduction for quicker close, leave appliances, etc.",
+                            "🤔 In multiple offers: highest price may not be best – consider terms."
+                        ],
+                        high: [
+                            "📈 Use escalation clauses to win without overpaying (for buyers).",
+                            "💡 Offer home warranty ($500-700) as sweetener.",
+                            "⚖️ Remember: best deal isn't always highest price – terms matter."
+                        ]
+                    },
+                    "Home Condition": {
+                        why: "Inspection surprises kill 1 in 5 FSBO deals or cost huge concessions.",
+                        low: [
+                            "🔍 Schedule pre-listing inspection ($300-500) – find issues BEFORE they're leverage.",
+                            "🛠️ Fix obvious problems: leaky faucets, cracked windows, GFCI outlets.",
+                            "❄️ Service HVAC and have records ready – buyers fear expensive systems.",
+                            "💧 Check for water damage, mold, roof condition – big red flags.",
+                            "📋 Get quotes for major repairs – know what you're facing."
+                        ],
+                        moderate: [
+                            "📋 Provide repair receipts – builds buyer confidence.",
+                            "🛡️ Offer home warranty – insurance against post-sale disputes.",
+                            "📝 Create inspection summary sheet highlighting positives."
+                        ],
+                        high: [
+                            "📋 Create 'Home Improvements' timeline with dates and contractors.",
+                            "💡 Consider pre-offer inspection available to serious buyers.",
+                            "⚖️ Price in known issues – be transparent."
+                        ]
+                    },
+                    "Risk Awareness": {
+                        why: "FSBOs face 3x more liability – one mistake can cost your entire equity.",
+                        low: [
+                            "⚠️ Learn top 5 deal killers: financing fall-through, low appraisal, inspection issues, title problems, disclosure omissions.",
+                            "💰 Understand 'appraisal gap' – if home appraises low, you must lower price or buyer walks.",
+                            "🏦 Know financing can fail even after pre-approval – don't make non-refundable plans.",
+                            "📋 Research common title issues: easements, liens, boundary disputes.",
+                            "⚖️ Have attorney review your contract BEFORE signing."
+                        ],
+                        moderate: [
+                            "📚 Learn about 'contingency removal' – once removed, buyer can't back out.",
+                            "⚠️ Understand option period – buyer can walk for any reason, keeps earnest money.",
+                            "📉 Know what happens if inspection reveals problems – typical resolution paths."
+                        ],
+                        high: [
+                            "📋 Create risk register: list everything that could go wrong, your backup plan.",
+                            "💡 If deal seems 'too good to be true,' verify everything twice.",
+                            "⚖️ Consider seller's title insurance for protection."
+                        ]
+                    },
+                    "Seller Flexibility": {
+                        why: "Rigid sellers lose buyers – flexible sellers sell faster and for more.",
+                        low: [
+                            "📅 Allow evening and weekend showings – most buyers work 9-5.",
+                            "🔑 Consider lockbox for showings without you – buyers feel less pressure.",
+                            "📋 Create showing checklist: lights on, blinds open, shoes off, pets away.",
+                            "📱 Respond to inquiries within 2 hours – buyers contact multiple homes."
+                        ],
+                        moderate: [
+                            "📅 Offer flexible closing date – 30, 45, or 60 days expands pool.",
+                            "🏠 Consider rent-back option if you need time after closing.",
+                            "🔄 Be open to minor contingencies – washer/dryer, minor repairs."
+                        ],
+                        high: [
+                            "📅 Prepare for quick close – have next housing lined up.",
+                            "💡 Accommodate buyer inspectors, appraisers, contractors.",
+                            "⚖️ Be ready to negotiate small items to save big deal."
+                        ]
+                    },
+                    "Mindset": {
+                        why: "FSBO is a part-time job – emotionally and logistically demanding.",
+                        low: [
+                            "📚 Read 'FSBO Success Guide' or similar – know what you're taking on.",
+                            "💬 Talk to 3 people who sold FSBO – ask what they'd do differently.",
+                            "🤔 Ask yourself: 'If this gets hard, will I stick with it or wish I had help?'",
+                            "📝 Write where you're confident – and where you're uncertain.",
+                            "📅 Block 10 hours/week for FSBO work – calls, showings, paperwork."
+                        ],
+                        moderate: [
+                            "💡 Identify blind spots – what don't you know? (usually legal, negotiation).",
+                            "🎯 Consider hybrid: use Realtor for pricing/contracts, DIY showings.",
+                            "📊 Compare cost of mistakes vs. cost of help – which is higher?"
+                        ],
+                        high: [
+                            "🎓 Share knowledge with other FSBOs – teaching reinforces learning.",
+                            "💎 Recognize even experts use experts (doctors see doctors, lawyers hire lawyers).",
+                            "⚖️ At minimum, have attorney review everything."
+                        ]
+                    }
+                };
+                return db[cat] || { why: "", low: [], moderate: [], high: [] };
+            }
+
+            // Show results modal
+            function showResults(total) {
+                const modal = document.getElementById('resultsModal');
+                const container = document.getElementById('fullResults');
+
+                if (!modal || !container) return;
+
+                let riskClass = '', riskLabel = '';
+                if (total < 2.5) { riskClass = 'high-risk'; riskLabel = '🔴 Higher Risk – FSBO Will Be Challenging'; }
+                else if (total < 4) { riskClass = 'moderate-risk'; riskLabel = '🟡 Moderate Risk – Proceed Carefully'; }
+                else { riskClass = 'low-risk'; riskLabel = '🟢 Low Risk – You\'re Well Prepared'; }
+
+                let grade = total >= 4.5 ? 'Excellent' : total >= 3.5 ? 'Good' : total >= 2.5 ? 'Fair' : 'Needs Attention';
+
+                let html = `
+                    <div class="final-score-box">
+                        <div style="font-size:14px; opacity:0.8;">FSBO Readiness</div>
+                        <div class="final-score-number">${total.toFixed(1)}/5.0</div>
+                        <div class="grade-badge">${grade}</div>
+                        <div class="lead-score-badge ${riskClass}">${riskLabel}</div>
+                    </div>
+                    <div class="category-results">
+                `;
+
+                categories.forEach(c => {
+                    const col = c.rating >= 4 ? '#059669' : c.rating >= 2.5 ? '#d97706' : '#b91c1c';
+                    const data = getCategoryData(c.name);
+                    let tips = [];
+                    if (c.rating < 3) tips = data.low;
+                    else if (c.rating < 4) tips = data.moderate;
+                    else tips = data.high;
+
+                    html += `<div class="category-card" style="border-left-color: ${col};">`;
+                    html += `<div class="category-header"><span class="category-name">${c.name}</span><span class="category-score" style="color:${col};">${c.rating.toFixed(1)}</span></div>`;
+                    html += `<div class="why-matters">📌 ${data.why}</div>`;
+                    html += `<div class="action-plan"><h4>Your Action Steps</h4><ul class="action-list">`;
+                    tips.forEach(t => html += `<li>${t}</li>`);
+                    html += `</ul></div></div>`;
+                });
+
+                html += `</div>`;
+
+                // Priority plan
+                const lowCount = categories.filter(c => c.rating < 3).length;
+                const medCount = categories.filter(c => c.rating >= 3 && c.rating < 4).length;
+                html += `
+                    <div class="priority-plan">
+                        <h3>Your Next Steps</h3>
+                        <div class="priority-step"><span class="step-num">1</span><div><strong>Address ${lowCount} High‑Priority Areas</strong> – These will impact your sale most</div></div>
+                        <div class="priority-step"><span class="step-num">2</span><div><strong>Strengthen ${medCount} Moderate Areas</strong> – Build confidence here</div></div>
+                        <div class="priority-step"><span class="step-num">3</span><div><strong>Leverage Your Strengths</strong> – Use what you already know</div></div>
+                    </div>
+                `;
+
+                container.innerHTML = html;
+                modal.style.display = 'flex';
+            }
+
+            // Global functions
+            window.closeModal = () => {
+                const modal = document.getElementById('resultsModal');
+                if (modal) modal.style.display = 'none';
+            };
+            
+            window.shareFB = () => window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href));
+            window.shareText = () => window.location.href = 'sms:?body=Check%20out%20this%20FSBO%20readiness%20tool:%20'+encodeURIComponent(window.location.href);
+            window.shareEmail = () => window.location.href = 'mailto:?subject=Free%20FSBO%20Readiness%20Tool&body=I%20found%20this%20helpful%20assessment%20for%20selling%20on%20your%20own:%20'+encodeURIComponent(window.location.href);
+            
+            window.toggleFAQ = (el) => { 
+                el.classList.toggle('active'); 
+                const s = el.querySelector('.faq-question span'); 
+                if(s) s.innerText = el.classList.contains('active') ? '−' : '+'; 
+            };
+            
+            window.scheduleConsult = () => window.location.href = 'mailto:brandonherbertrealtor@gmail.com?subject=Free%20FSBO%20Review&body=Hi%20Brandon%2C%0A%0AI%20just%20took%20the%20FSBO%20readiness%20quiz.%20Can%20we%20chat%20for%2015%20minutes%20about%20my%20situation%3F%0A%0AThanks!';
+            
+            window.downloadPDF = () => alert('📄 To save as PDF: Print this page (Ctrl+P) and choose "Save as PDF".');
+
+            // Initialize
+            renderQuestions();
+            updateProgress();
+        })();
+    </script>
+</body>
+</html>
